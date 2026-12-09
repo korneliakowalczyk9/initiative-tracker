@@ -26,7 +26,7 @@ The project follows an iterative approach, covering product discovery, UX/UI des
 
 ## AI assistance
 
-AI tools were used to help draft documentation, explore design options and build the prototype. The product decisions, scope and priorities are my own: AI suggestions were treated as proposals, and only decisions I confirmed are recorded in the project documents.
+AI tools were used to help draft documentation, explore design options and build the prototype. The product decisions, scope and priorities are my own: AI suggestions were treated as proposals and only decisions I confirmed are recorded in the project documents.
 
 ## Discovery Prototype
 
