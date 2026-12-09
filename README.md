@@ -35,9 +35,9 @@ The authorized, fictional-data status-flow prototype is available at [UI/prototy
 ## Working principles
 
 - The project is at the discovery stage; implementation beyond the prototype waits until requirements and MVP scope are agreed.
-- Confirmed requirements, assumptions and suggestions are kept distinct, and recommendations are explained rather than assumed.
+- Confirmed requirements, assumptions and suggestions are kept distinct.
 - All example data is fictional.
-- The prototype stays small, with no backend, authentication or persistent storage.
+- The prototype stays small, with no backend, authentication or persistent storage. UI and case only.
 
 ## Disclaimer
 
